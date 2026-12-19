@@ -5,16 +5,16 @@
  * Preencha abaixo os dados oficiais antes da publicação final.
  */
 const PALLAS_CONFIG = {
-  whatsappNumber: "", // Ex: "5527999999999"
-  instagramUrl: "https://www.instagram.com/",
+  whatsappNumber: "5527996568209", // Ex: "5527999999999"
+  instagramUrl: "https://www.instagram.com/pallassalao/",
   googleMapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Av.+Gov.+Eurico+Resende,+160,+Jardim+Camburi,+Vit%C3%B3ria+-+ES",
+    "https://www.google.com/maps/search/?api=1&query=Jardim+Camburi,+Vit%C3%B3ria+-+ES",
   googleReviewsUrl:
     "https://www.google.com/search?q=PALLAS+Sal%C3%A3o+Deluxe+Beauty+Jardim+Camburi+Vit%C3%B3ria+ES",
   messages: {
     geral: "Olá! Gostaria de agendar um horário no PALLAS.",
     noiva:
-      "Olá! Gostaria de conhecer melhor a experiência de Dia da Noiva do PALLAS.",
+      "Olá! Gostaria de saber mais sobre os atendimentos do PALLAS.",
     cabelo:
       "Olá! Gostaria de saber mais sobre os atendimentos de Cabelo no PALLAS.",
     maquiagem:
@@ -247,63 +247,63 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // ------------------------------------------------------------------------
-  // 6. Transformações — Carrossel Estilo Stories (Pronto para Vídeos) + Lightbox
+  // 6. Transformações — Carrossel Estilo galeria (Pronto para Vídeos) + Lightbox
   // ------------------------------------------------------------------------
-  const storiesTrack = document.getElementById("stories-track");
-  const storyCards = Array.from(document.querySelectorAll("[data-story-card]"));
-  const storyPrevBtn = document.getElementById("stories-prev");
-  const storyNextBtn = document.getElementById("stories-next");
+  const galeriaTrack = document.getElementById("galeria-track");
+  const galeriaCards = Array.from(document.querySelectorAll("[data-galeria-card]"));
+  const galeriaPrevBtn = document.getElementById("galeria-prev");
+  const galeriaNextBtn = document.getElementById("galeria-next");
 
-  let activeStoryIndex = 0;
-  let storyTimer = null;
+  let activegaleriaIndex = 0;
+  let galeriaTimer = null;
 
-  const setActiveStory = (index, scrollIntoView = false) => {
-    if (storyCards.length === 0) return;
-    activeStoryIndex = (index + storyCards.length) % storyCards.length;
+  const setActivegaleria = (index, scrollIntoView = false) => {
+    if (galeriaCards.length === 0) return;
+    activegaleriaIndex = (index + galeriaCards.length) % galeriaCards.length;
 
-    storyCards.forEach((card, i) => {
-      card.classList.toggle("is-active", i === activeStoryIndex);
-      card.classList.toggle("border-champagne/70", i === activeStoryIndex);
-      card.classList.toggle("border-gold/20", i !== activeStoryIndex);
+    galeriaCards.forEach((card, i) => {
+      card.classList.toggle("is-active", i === activegaleriaIndex);
+      card.classList.toggle("border-champagne/70", i === activegaleriaIndex);
+      card.classList.toggle("border-gold/20", i !== activegaleriaIndex);
     });
 
-    if (scrollIntoView && storiesTrack) {
-      const target = storyCards[activeStoryIndex];
-      const offset = target.offsetLeft - storiesTrack.offsetLeft;
-      storiesTrack.scrollTo({ left: offset, behavior: "smooth" });
+    if (scrollIntoView && galeriaTrack) {
+      const target = galeriaCards[activegaleriaIndex];
+      const offset = target.offsetLeft - galeriaTrack.offsetLeft;
+      galeriaTrack.scrollTo({ left: offset, behavior: "smooth" });
     }
   };
 
-  const resetStoryTimer = () => {
-    if (storyTimer) clearInterval(storyTimer);
-    if (!prefersReducedMotion && storyCards.length > 1) {
-      storyTimer = setInterval(() => {
-        setActiveStory(activeStoryIndex + 1, false);
+  const resetgaleriaTimer = () => {
+    if (galeriaTimer) clearInterval(galeriaTimer);
+    if (!prefersReducedMotion && galeriaCards.length > 1) {
+      galeriaTimer = null; if (false) setInterval(() => {
+        setActivegaleria(activegaleriaIndex + 1, false);
       }, 4200);
     }
   };
 
-  storyPrevBtn?.addEventListener("click", () => {
-    setActiveStory(activeStoryIndex - 1, true);
-    resetStoryTimer();
+  galeriaPrevBtn?.addEventListener("click", () => {
+    setActivegaleria(activegaleriaIndex - 1, true);
+    resetgaleriaTimer();
   });
 
-  storyNextBtn?.addEventListener("click", () => {
-    setActiveStory(activeStoryIndex + 1, true);
-    resetStoryTimer();
+  galeriaNextBtn?.addEventListener("click", () => {
+    setActivegaleria(activegaleriaIndex + 1, true);
+    resetgaleriaTimer();
   });
 
-  storyCards.forEach((card, idx) => {
+  galeriaCards.forEach((card, idx) => {
     card.addEventListener("mouseenter", () => card.classList.add("is-paused"));
     card.addEventListener("mouseleave", () => card.classList.remove("is-paused"));
     card.addEventListener("click", () => {
-      setActiveStory(idx, false);
+      setActivegaleria(idx, false);
       openLightbox(card);
     });
   });
 
-  setActiveStory(0, false);
-  resetStoryTimer();
+  setActivegaleria(0, false);
+  resetgaleriaTimer();
 
   // Lightbox (Suporta Imagens e Futuros Vídeos MP4)
   const lightbox = document.getElementById("gallery-lightbox");
@@ -320,9 +320,9 @@ document.addEventListener("DOMContentLoaded", () => {
   let lastFocusedTrigger = null;
 
   const updateLightboxSlide = (index) => {
-    if (storyCards.length === 0) return;
-    currentLightboxIndex = (index + storyCards.length) % storyCards.length;
-    const card = storyCards[currentLightboxIndex];
+    if (galeriaCards.length === 0) return;
+    currentLightboxIndex = (index + galeriaCards.length) % galeriaCards.length;
+    const card = galeriaCards[currentLightboxIndex];
     const videoSrc = card.getAttribute("data-video");
     const img = card.querySelector("img");
 
@@ -333,7 +333,7 @@ document.addEventListener("DOMContentLoaded", () => {
       lightboxVideo.play().catch(() => {});
     } else if (lightboxImg && img) {
       if (lightboxVideo) {
-        lightboxVideo.pause();
+        lightboxVideo.pause(); lightboxVideo.removeAttribute("src"); lightboxVideo.load();
         lightboxVideo.classList.add("hidden");
       }
       lightboxImg.classList.remove("hidden");
@@ -343,11 +343,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     lightboxTitle.textContent = card.getAttribute("data-title") || "";
     lightboxCategory.textContent = card.getAttribute("data-label") || "";
-    lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${storyCards.length}`;
+    lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${galeriaCards.length}`;
   };
 
   const openLightbox = (clickedCard) => {
-    const index = storyCards.indexOf(clickedCard);
+    const index = galeriaCards.indexOf(clickedCard);
     lastFocusedTrigger = clickedCard;
     updateLightboxSlide(index >= 0 ? index : 0);
     lightbox.classList.add("is-open");
@@ -358,7 +358,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const closeLightbox = () => {
     if (!lightbox || !lightbox.classList.contains("is-open")) return;
-    if (lightboxVideo) lightboxVideo.pause();
+    if (lightboxVideo) lightboxVideo.pause(); lightboxVideo.removeAttribute("src"); lightboxVideo.load();
     lightbox.classList.remove("is-open");
     lightbox.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
@@ -591,3 +591,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+// Galeria: arrasto nativo sem clique acidental; vídeo sem reprodução fora de vista.
+(() => {
+  const track = document.getElementById("galeria-track");
+  if (track) {
+    let startX = 0, startScroll = 0, dragged = false;
+    track.addEventListener("pointerdown", (e) => { startX = e.clientX; startScroll = track.scrollLeft; dragged = false; }, { passive: true });
+    track.addEventListener("pointermove", (e) => { if (Math.abs(e.clientX - startX) > 8 || Math.abs(track.scrollLeft - startScroll) > 8) dragged = true; }, { passive: true });
+    track.addEventListener("click", (e) => { if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+    const fill = document.querySelector(".galeria-progress-fill");
+    const update = () => { if (!fill) return; const max = track.scrollWidth - track.clientWidth; fill.style.width = (max > 0 ? 12 + (track.scrollLeft / max) * 88 : 100) + "%"; };
+    track.addEventListener("scroll", update, { passive: true }); update();
+  }
+  document.querySelectorAll("video").forEach((v) => { v.setAttribute("playsinline", ""); v.preload = "none"; v.removeAttribute("autoplay"); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) document.querySelectorAll("video").forEach((v) => v.pause()); });
+})();
