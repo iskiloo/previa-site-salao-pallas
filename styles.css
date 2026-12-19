@@ -1,0 +1,207 @@
+/* ==========================================================================
+   PALLAS SALÃO DELUXE BEAUTY — LUXURY EDITORIAL DESIGN SYSTEM
+   ========================================================================== */
+
+:root {
+  --bg-obsidian: #090807;
+  --bg-graphite: #141210;
+  --bg-surface: #1b1815;
+  --text-cream: #f3ece1;
+  --text-muted: #c9bfb0;
+  --accent-champagne: #d9b67d;
+  --accent-champagne-light: #e6c999;
+  --accent-gold: #b89355;
+  --border-hairline: rgba(184, 147, 85, 0.28);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-cream);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-cream);
+  overflow-x: hidden;
+}
+
+.font-serif-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-obsidian);
+}
+::-webkit-scrollbar-thumb {
+  background: #2f2922;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-champagne);
+  outline-offset: 3px;
+}
+
+/* Top Reading Progress Bar */
+#scroll-progress {
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 0.08s linear;
+}
+
+/* Sticky Header */
+.site-header {
+  transition: background-color 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              padding 0.35s ease;
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(9, 8, 7, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+/* Subtle Architectural Hairline Curves */
+.editorial-arc {
+  pointer-events: none;
+  border: 1px solid rgba(217, 182, 125, 0.22);
+  border-radius: 9999px;
+}
+
+/* Dynamic Word Transition (Universo PALLAS — Rápido & Fluido) */
+.dynamic-word-slot {
+  display: inline-block;
+  min-width: 260px;
+  transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dynamic-word-slot.is-exiting {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.dynamic-word-slot.is-entering {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: none;
+}
+
+/* Rotating Feature Ticker (O Novo PALLAS) */
+.feature-ticker-card {
+  transition: opacity 0.26s ease, transform 0.26s ease;
+}
+.feature-ticker-card.is-switching {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+/* Editorial Image Hover Zoom */
+.editorial-card-img {
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.group:hover .editorial-card-img {
+  transform: scale(1.06);
+}
+
+/* Stories Track */
+.stories-track {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.stories-track::-webkit-scrollbar {
+  display: none;
+}
+
+.story-progress-fill {
+  width: 0%;
+  transition: width 0.1s linear;
+}
+.story-card.is-active .story-progress-fill {
+  animation: storyFill 4.2s linear forwards;
+}
+.story-card.is-paused.is-active .story-progress-fill {
+  animation-play-state: paused;
+}
+
+@keyframes storyFill {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+/* Primary & Secondary Luxury Buttons */
+.btn-champagne {
+  background-color: var(--accent-champagne);
+  color: #090807;
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.btn-champagne:hover {
+  background-color: var(--accent-champagne-light);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px -8px rgba(217, 182, 125, 0.42);
+}
+
+.btn-outline-gold {
+  border: 1px solid rgba(217, 182, 125, 0.55);
+  color: var(--text-cream);
+  background-color: rgba(9, 8, 7, 0.45);
+  transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+.btn-outline-gold:hover {
+  border-color: var(--accent-champagne);
+  background-color: rgba(217, 182, 125, 0.14);
+  color: var(--accent-champagne-light);
+  transform: translateY(-1px);
+}
+
+/* Side Chapter Indicator */
+.chapter-dot {
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+.chapter-dot.is-active {
+  color: var(--accent-champagne);
+  transform: scale(1.15);
+}
+
+/* Modal & Lightbox Transitions */
+.modal-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.modal-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .dynamic-word-slot,
+  .feature-ticker-card,
+  .editorial-card-img,
+  .btn-champagne,
+  .btn-outline-gold,
+  .site-header,
+  .story-progress-fill {
+    transition: none !important;
+    animation: none !important;
+  }
+  .group:hover .editorial-card-img {
+    transform: none;
+  }
+}

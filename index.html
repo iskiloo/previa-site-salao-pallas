@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PALLAS Salão Deluxe Beauty | Jardim Camburi, Vitória – ES</title>
+  <meta
+    name="description"
+    content="PALLAS Salão Deluxe Beauty em Jardim Camburi, Vitória – ES. Conceito e Autoridade em Beleza. Seu atendimento, uma experiência!"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#090807",
+            graphite: "#141210",
+            surface: "#1B1815",
+            champagne: "#D9B67D",
+            "champagne-light": "#E6C999",
+            cream: "#F3ECE1",
+            "cream-muted": "#C9BFB0",
+            gold: "#B89355",
+          },
+          fontFamily: {
+            serif: ["Playfair Display", "Georgia", "serif"],
+            sans: ["Inter", "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-obsidian text-cream selection:bg-champagne selection:text-obsidian">
+  <!-- Barra de Progresso Editorial -->
+  <div
+    id="scroll-progress"
+    class="fixed top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-gold via-champagne to-champagne-light z-50 pointer-events-none"
+    aria-hidden="true"
+  ></div>
+
+  <a
+    href="#inicio"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-champagne focus:text-obsidian focus:rounded-full focus:text-sm focus:font-medium"
+  >
+    Ir para o conteúdo principal
+  </a>
+
+  <!-- =======================================================================
+       HEADER / NAVEGAÇÃO COMPLETA (FIEL À PRANCHA HERO)
+       ======================================================================= -->
+  <header
+    id="site-header"
+    class="site-header fixed top-0 left-0 right-0 z-40 py-4 md:py-5"
+  >
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between gap-4">
+      <!-- Identidade Oficial Simplificada -->
+      <a
+        href="#inicio"
+        class="flex items-center gap-3 group cursor-pointer shrink-0"
+        aria-label="PALLAS Salão Deluxe Beauty — Início"
+      >
+        <svg
+          width="40"
+          height="40"
+          viewBox="0 0 64 64"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+          class="shrink-0 transition-transform duration-300 group-hover:scale-105"
+        >
+          <defs>
+            <linearGradient id="pallasGoldGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E6C999" />
+              <stop offset="50%" stop-color="#D9B67D" />
+              <stop offset="100%" stop-color="#A67E3E" />
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="29" stroke="url(#pallasGoldGrad)" stroke-width="1.6" />
+          <path
+            d="M25 18H35.5C41.8 18 45.5 21.3 45.5 26.2C45.5 31.3 41.5 34.8 35.2 34.8H29.5V46.5H25V18ZM29.5 21.8V31H34.8C38.8 31 41 29.1 41 26.2C41 23.4 38.8 21.8 34.8 21.8H29.5Z"
+            fill="url(#pallasGoldGrad)"
+          />
+          <path
+            d="M31.5 24.5C26 24.5 21.5 28.2 21.5 32.8C21.5 36.7 24.8 39.8 29.2 40.7"
+            stroke="url(#pallasGoldGrad)"
+            stroke-width="1.8"
+            stroke-linecap="round"
+          />
+        </svg>
+        <div class="leading-none">
+          <span class="font-serif-editorial text-lg sm:text-xl tracking-[0.26em] text-cream block">
+            PALLAS
+          </span>
+          <span class="text-[8px] tracking-[0.3em] uppercase text-champagne/80 hidden sm:block mt-1">
+            Salão Deluxe Beauty
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Completa Desktop -->
+      <nav aria-label="Navegação principal" class="hidden xl:flex items-center gap-6 text-[13px] tracking-[0.04em] text-cream/85 whitespace-nowrap">
+        <a href="#inicio" class="hover:text-champagne transition-colors py-1">Início</a>
+        <a href="#o-pallas" class="hover:text-champagne transition-colors py-1">Sobre o Pallas</a>
+        <a href="#especialidades" class="hover:text-champagne transition-colors py-1">Serviços</a>
+        <a href="#transformacoes" class="hover:text-champagne transition-colors py-1">Resultados</a>
+        <a href="#profissionais" class="hover:text-champagne transition-colors py-1">Equipe</a>
+        <a href="#dia-da-noiva" class="hover:text-champagne transition-colors py-1">Noivas</a>
+        <a href="#avaliacoes" class="hover:text-champagne transition-colors py-1">Avaliações</a>
+        <a href="#contato" class="hover:text-champagne transition-colors py-1">Contato</a>
+      </nav>
+
+      <!-- Navegação Compacta Tablet/Notebook (lg) -->
+      <nav aria-label="Navegação principal" class="hidden lg:flex xl:hidden items-center gap-5 text-[12.5px] tracking-[0.04em] text-cream/85 whitespace-nowrap">
+        <a href="#o-pallas" class="hover:text-champagne transition-colors py-1">O PALLAS</a>
+        <a href="#especialidades" class="hover:text-champagne transition-colors py-1">Serviços</a>
+        <a href="#transformacoes" class="hover:text-champagne transition-colors py-1">Resultados</a>
+        <a href="#profissionais" class="hover:text-champagne transition-colors py-1">Equipe</a>
+        <a href="#dia-da-noiva" class="hover:text-champagne transition-colors py-1">Noivas</a>
+        <a href="#contato" class="hover:text-champagne transition-colors py-1">Contato</a>
+      </nav>
+
+      <!-- CTA + Mobile Trigger -->
+      <div class="flex items-center gap-3 shrink-0">
+        <a
+          href="#contato"
+          data-whatsapp="geral"
+          class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full btn-outline-gold text-xs uppercase tracking-[0.14em] font-medium cursor-pointer whitespace-nowrap"
+        >
+          <i data-lucide="message-circle" class="w-3.5 h-3.5 text-champagne" aria-hidden="true"></i>
+          <span>Agendar horário</span>
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-gold/30 text-cream hover:border-champagne hover:text-champagne transition-colors cursor-pointer"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Indicador Lateral de Capítulos (Desktop) -->
+  <aside
+    aria-label="Progresso das seções"
+    class="hidden 2xl:flex fixed right-6 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-3 text-[10px] font-medium tracking-widest text-cream-muted/45"
+  >
+    <a href="#inicio" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">01</a>
+    <a href="#universo" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">02</a>
+    <a href="#especialidades" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">03</a>
+    <a href="#transformacoes" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">04</a>
+    <a href="#o-pallas" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">05</a>
+    <a href="#profissionais" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">06</a>
+    <a href="#dia-da-noiva" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">07</a>
+    <a href="#avaliacoes" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">08</a>
+    <a href="#contato" data-chapter-link class="chapter-dot hover:text-champagne py-0.5">09</a>
+  </aside>
+
+  <!-- Mobile Drawer -->
+  <div
+    id="mobile-drawer"
+    class="fixed inset-0 z-50 bg-obsidian/98 backdrop-blur-xl translate-x-full pointer-events-none transition-transform duration-300 lg:hidden flex flex-col justify-between p-8"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-label="Menu de navegação"
+  >
+    <div class="flex items-center justify-between">
+      <span class="font-serif-editorial text-xl tracking-[0.26em] text-cream">PALLAS</span>
+      <button
+        id="mobile-menu-close"
+        type="button"
+        class="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center text-cream hover:text-champagne cursor-pointer"
+        aria-label="Fechar menu"
+      >
+        <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <nav class="flex flex-col gap-5 my-auto" aria-label="Menu mobile">
+      <a href="#inicio" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">Início</a>
+      <a href="#universo" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">Universo PALLAS</a>
+      <a href="#especialidades" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">Especialidades</a>
+      <a href="#transformacoes" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">Transformações</a>
+      <a href="#o-pallas" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">O Novo PALLAS</a>
+      <a href="#profissionais" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">Profissionais</a>
+      <a href="#dia-da-noiva" data-mobile-link class="font-serif-editorial text-2xl text-champagne italic">Dia da Noiva</a>
+      <a href="#avaliacoes" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">Avaliações</a>
+      <a href="#contato" data-mobile-link class="font-serif-editorial text-2xl text-cream hover:text-champagne transition-colors">Visite o PALLAS</a>
+    </nav>
+
+    <div class="pt-6 border-t border-gold/20 flex flex-col gap-4">
+      <a
+        href="#contato"
+        data-whatsapp="geral"
+        class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full btn-champagne text-sm font-medium tracking-wide cursor-pointer"
+      >
+        <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+        <span>Agendar horário</span>
+      </a>
+      <p class="text-[11px] tracking-[0.2em] uppercase text-cream-muted text-center">
+        Jardim Camburi • Vitória – ES
+      </p>
+    </div>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         SEÇÃO 1 — HERO | APRESENTAÇÃO (COM A FOTO OFICIAL DA MODELO)
+         ===================================================================== -->
+    <section
+      id="inicio"
+      class="relative min-h-screen w-full flex flex-col justify-between overflow-hidden bg-obsidian pt-24 pb-8"
+    >
+      <!-- Fotografia de Alta Resolução da Hero -->
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img
+          src="assets/images/hero-model.jpg"
+          alt="Modelo editorial do PALLAS Salão Deluxe Beauty com cabelos castanhos volumosos"
+          class="hero-portrait w-full h-full object-cover object-top lg:object-[78%_top]"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/80 lg:via-obsidian/45 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/65 lg:to-obsidian/30"></div>
+      </div>
+
+      <!-- Arcos Arquitetônicos Sutis -->
+      <div class="editorial-arc absolute -left-40 -top-24 w-[440px] h-[440px] opacity-55 hidden lg:block"></div>
+      <div class="editorial-arc absolute -right-40 bottom-12 w-[360px] h-[360px] opacity-40 hidden lg:block"></div>
+
+      <!-- Conteúdo Principal -->
+      <div class="relative z-10 max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12 my-auto py-12 lg:py-16">
+        <div class="max-w-2xl">
+          <div class="hero-stagger flex items-center gap-4 mb-6">
+            <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+              PALLAS Salão Deluxe Beauty
+            </span>
+            <span class="h-px w-16 bg-gold/65" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-stagger font-serif-editorial text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] leading-[1.06] tracking-tight text-cream font-normal mb-6">
+            Beleza com conceito.<br />
+            <span class="italic text-champagne">Excelência em cada detalhe.</span>
+          </h1>
+
+          <p class="hero-stagger text-base sm:text-xl text-cream/90 leading-relaxed max-w-xl mb-10 font-light">
+            Há 10 anos construindo uma história de beleza. Agora, um novo capítulo para você conhecer.
+          </p>
+
+          <div class="hero-stagger flex flex-wrap items-center gap-4">
+            <a
+              href="#contato"
+              data-whatsapp="geral"
+              class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full btn-champagne text-sm font-medium tracking-wide cursor-pointer"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+              <span>Agendar horário</span>
+            </a>
+
+            <a
+              href="#universo"
+              class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full btn-outline-gold text-sm font-medium tracking-wide cursor-pointer"
+            >
+              <span>Descubra o PALLAS</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-champagne" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rodapé da Hero -->
+      <div class="relative z-10 max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between gap-4 pt-6 border-t border-cream/10">
+        <p class="text-[11px] uppercase tracking-[0.28em] text-cream-muted">
+          Beleza • Cuidado • Confiança
+        </p>
+
+        <a
+          href="#universo"
+          aria-label="Rolar para a próxima seção"
+          class="w-9 h-12 rounded-full border border-gold/45 flex items-center justify-center text-cream/85 hover:border-champagne hover:text-champagne transition-colors cursor-pointer animate-bounce"
+        >
+          <i data-lucide="arrow-down" class="w-4 h-4" aria-hidden="true"></i>
+        </a>
+
+        <p class="text-[11px] uppercase tracking-[0.28em] text-cream-muted text-right">
+          Jardim Camburi • Vitória – ES
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 2 — UNIVERSO PALLAS | CONEXÃO EMOCIONAL (IMAGEM FIEL + TROCA RÁPIDA)
+         ===================================================================== -->
+    <section
+      id="universo"
+      class="reveal-section relative min-h-screen w-full flex items-center overflow-hidden bg-graphite border-t border-gold/15 py-24"
+    >
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img
+          src="assets/images/universo-model.jpg"
+          alt="Momento de serenidade e brilho natural no Universo PALLAS"
+          class="w-full h-full object-cover object-center lg:object-right opacity-90"
+          loading="lazy"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-graphite via-graphite/85 lg:via-graphite/55 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-graphite via-transparent to-graphite/45"></div>
+      </div>
+
+      <div class="editorial-arc absolute -left-52 top-1/2 -translate-y-1/2 w-[540px] h-[540px] opacity-40 hidden lg:block"></div>
+
+      <div class="relative z-10 max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="max-w-2xl">
+          <div class="reveal-item flex items-center gap-4 mb-8">
+            <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+            <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+              Universo PALLAS
+            </span>
+          </div>
+
+          <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl lg:text-6xl leading-[1.12] text-cream font-normal mb-10">
+            Saia daqui ainda mais...
+            <span class="block mt-3 sm:mt-4">
+              <span
+                id="dynamic-word"
+                class="dynamic-word-slot italic text-champagne text-5xl sm:text-6xl lg:text-[5.25rem]"
+                aria-live="polite"
+              >Radiante.</span>
+            </span>
+          </h2>
+
+          <div class="reveal-item pl-6 border-l-2 border-gold/60 max-w-xl">
+            <p class="text-lg sm:text-xl text-cream/90 leading-relaxed font-light">
+              Um momento dedicado a você, à sua beleza e à forma como você se sente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 3 — ESPECIALIDADES (CARDS MAIORES + TEXTOS MAIORES + FOTOS ZIP)
+         ===================================================================== -->
+    <section
+      id="especialidades"
+      class="reveal-section relative min-h-screen w-full flex items-center bg-obsidian border-t border-gold/15 py-24 lg:py-28"
+    >
+      <div class="max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Coluna Editorial Esquerda (Textos Maiores e Mais Imponentes) -->
+          <div class="lg:col-span-4 space-y-7">
+            <div class="reveal-item flex items-center gap-4">
+              <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+              <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+                Especialidades
+              </span>
+            </div>
+
+            <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl lg:text-[3.25rem] leading-[1.1] text-cream font-normal">
+              Um universo de <span class="italic text-champagne">possibilidades</span> para sua beleza.
+            </h2>
+
+            <p class="reveal-item text-base sm:text-lg text-cream-muted leading-relaxed font-light">
+              Diferentes especialidades, profissionais dedicados e cuidado em cada atendimento. Descubra tudo o que o PALLAS oferece.
+            </p>
+
+            <div class="reveal-item pt-3">
+              <a
+                href="#contato"
+                data-whatsapp="geral"
+                class="inline-flex items-center gap-3 px-7 py-4 rounded-full btn-outline-gold text-xs uppercase tracking-[0.16em] font-medium cursor-pointer"
+              >
+                <span>Conheça nossos serviços</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-champagne" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4 Cards Maiores e Mais Altos à Direita -->
+          <div class="lg:col-span-8 reveal-grid grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+            <!-- Cabelo -->
+            <button
+              type="button"
+              data-specialty="cabelo"
+              class="reveal-card group relative aspect-[3/4.6] rounded-2xl overflow-hidden border border-gold/25 bg-surface text-left cursor-pointer"
+            >
+              <img
+                src="assets/images/spec-cabelo.jpg"
+                alt="Especialidade Cabelo no PALLAS"
+                class="editorial-card-img w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/25 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 right-0 p-6">
+                <span class="block h-px w-8 bg-champagne/80 mb-3 transition-all duration-300 group-hover:w-14"></span>
+                <h3 class="font-serif-editorial text-2xl text-cream tracking-[0.14em] uppercase mb-2">Cabelo</h3>
+                <p class="text-sm text-cream/80 font-light leading-snug">
+                  Saúde, movimento e brilho natural.
+                </p>
+              </div>
+            </button>
+
+            <!-- Maquiagem -->
+            <button
+              type="button"
+              data-specialty="maquiagem"
+              class="reveal-card group relative aspect-[3/4.6] rounded-2xl overflow-hidden border border-gold/25 bg-surface text-left cursor-pointer"
+            >
+              <img
+                src="assets/images/spec-maquiagem.jpg"
+                alt="Especialidade Maquiagem no PALLAS"
+                class="editorial-card-img w-full h-full object-cover object-top"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/25 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 right-0 p-6">
+                <span class="block h-px w-8 bg-champagne/80 mb-3 transition-all duration-300 group-hover:w-14"></span>
+                <h3 class="font-serif-editorial text-2xl text-cream tracking-[0.14em] uppercase mb-2">Maquiagem</h3>
+                <p class="text-sm text-cream/80 font-light leading-snug">
+                  Acabamento luminoso e elegante.
+                </p>
+              </div>
+            </button>
+
+            <!-- Unhas -->
+            <button
+              type="button"
+              data-specialty="unhas"
+              class="reveal-card group relative aspect-[3/4.6] rounded-2xl overflow-hidden border border-gold/25 bg-surface text-left cursor-pointer"
+            >
+              <img
+                src="assets/images/spec-unhas.jpg"
+                alt="Especialidade Unhas no PALLAS"
+                class="editorial-card-img w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/25 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 right-0 p-6">
+                <span class="block h-px w-8 bg-champagne/80 mb-3 transition-all duration-300 group-hover:w-14"></span>
+                <h3 class="font-serif-editorial text-2xl text-cream tracking-[0.14em] uppercase mb-2">Unhas</h3>
+                <p class="text-sm text-cream/80 font-light leading-snug">
+                  Cuidado minucioso em cada detalhe.
+                </p>
+              </div>
+            </button>
+
+            <!-- Estética -->
+            <button
+              type="button"
+              data-specialty="estetica"
+              class="reveal-card group relative aspect-[3/4.6] rounded-2xl overflow-hidden border border-gold/25 bg-surface text-left cursor-pointer"
+            >
+              <img
+                src="assets/images/spec-estetica.jpg"
+                alt="Especialidade Estética no PALLAS"
+                class="editorial-card-img w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/25 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 right-0 p-6">
+                <span class="block h-px w-8 bg-champagne/80 mb-3 transition-all duration-300 group-hover:w-14"></span>
+                <h3 class="font-serif-editorial text-2xl text-cream tracking-[0.14em] uppercase mb-2">Estética</h3>
+                <p class="text-sm text-cream/80 font-light leading-snug">
+                  Rituais faciais de bem-estar.
+                </p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 4 — TRANSFORMAÇÕES (STORIES / REELS DO INSTAGRAM PARA VÍDEOS)
+         ===================================================================== -->
+    <section
+      id="transformacoes"
+      class="reveal-section relative min-h-screen w-full flex items-center bg-graphite border-t border-gold/15 py-24 lg:py-28"
+    >
+      <div class="max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
+          <div class="max-w-2xl space-y-4">
+            <div class="reveal-item flex items-center gap-4">
+              <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+              <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+                Transformações • Stories &amp; Reels
+              </span>
+            </div>
+            <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl leading-[1.1] text-cream font-normal">
+              A beleza está nos detalhes. <span class="italic text-champagne">O resultado fala por si.</span>
+            </h2>
+            <p class="reveal-item text-base sm:text-lg text-cream-muted font-light leading-relaxed">
+              Cada produção revela técnica, cuidado e dedicação em cada escolha. Arraste ou navegue pelos stories para assistir às transformações.
+            </p>
+          </div>
+
+          <!-- Controles Laterais dos Stories -->
+          <div class="reveal-item flex items-center gap-3 shrink-0">
+            <button
+              id="stories-prev"
+              type="button"
+              aria-label="Story anterior"
+              class="w-12 h-12 rounded-full border border-gold/35 flex items-center justify-center text-cream hover:border-champagne hover:text-champagne transition-colors cursor-pointer"
+            >
+              <i data-lucide="chevron-left" class="w-5 h-5" aria-hidden="true"></i>
+            </button>
+            <button
+              id="stories-next"
+              type="button"
+              aria-label="Próximo story"
+              class="w-12 h-12 rounded-full border border-gold/35 flex items-center justify-center text-cream hover:border-champagne hover:text-champagne transition-colors cursor-pointer"
+            >
+              <i data-lucide="chevron-right" class="w-5 h-5" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Trilha Horizontal estilo Instagram Stories (9:16) -->
+        <div
+          id="stories-track"
+          class="stories-track reveal-grid flex gap-5 overflow-x-auto pb-4 snap-x snap-mandatory"
+        >
+          <!-- Story 1 -->
+          <button
+            type="button"
+            data-story-card
+            data-label="Story 01 • Cabelo & Movimento"
+            data-title="Transformação capilar com ondas naturais (espaço para vídeo)"
+            class="story-card reveal-card group relative shrink-0 w-[260px] sm:w-[290px] aspect-[9/16] rounded-3xl overflow-hidden border border-gold/25 bg-obsidian text-left snap-start cursor-pointer"
+          >
+            <!-- Barra de Progresso estilo Story -->
+            <div class="absolute top-3.5 left-4 right-4 z-20 h-1 rounded-full bg-cream/25 overflow-hidden">
+              <div class="story-progress-fill h-full bg-champagne"></div>
+            </div>
+            <img
+              src="assets/images/hero-model.jpg"
+              alt="Story de transformação em cabelo"
+              class="editorial-card-img w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-obsidian/35"></div>
+            <div class="absolute top-8 left-4 z-20 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian/65 backdrop-blur-sm border border-gold/30 text-[10px] uppercase tracking-wider text-champagne">
+              <i data-lucide="play" class="w-3 h-3 fill-champagne" aria-hidden="true"></i>
+              <span>Vídeo</span>
+            </div>
+            <div class="absolute bottom-6 left-5 right-5 z-20">
+              <span class="text-[10px] uppercase tracking-[0.22em] text-champagne block mb-1">Cabelo</span>
+              <p class="font-serif-editorial text-xl text-cream">Brilho &amp; Movimento</p>
+            </div>
+          </button>
+
+          <!-- Story 2 -->
+          <button
+            type="button"
+            data-story-card
+            data-label="Story 02 • Coloração & Mechas"
+            data-title="Iluminação dimensional em tons quentes (espaço para vídeo)"
+            class="story-card reveal-card group relative shrink-0 w-[260px] sm:w-[290px] aspect-[9/16] rounded-3xl overflow-hidden border border-gold/25 bg-obsidian text-left snap-start cursor-pointer"
+          >
+            <div class="absolute top-3.5 left-4 right-4 z-20 h-1 rounded-full bg-cream/25 overflow-hidden">
+              <div class="story-progress-fill h-full bg-champagne"></div>
+            </div>
+            <img
+              src="assets/images/trans-mechas.jpg"
+              alt="Story de coloração e mechas"
+              class="editorial-card-img w-full h-full object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-obsidian/35"></div>
+            <div class="absolute top-8 left-4 z-20 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian/65 backdrop-blur-sm border border-gold/30 text-[10px] uppercase tracking-wider text-champagne">
+              <i data-lucide="play" class="w-3 h-3 fill-champagne" aria-hidden="true"></i>
+              <span>Vídeo</span>
+            </div>
+            <div class="absolute bottom-6 left-5 right-5 z-20">
+              <span class="text-[10px] uppercase tracking-[0.22em] text-champagne block mb-1">Coloração</span>
+              <p class="font-serif-editorial text-xl text-cream">Tons &amp; Dimensão</p>
+            </div>
+          </button>
+
+          <!-- Story 3 -->
+          <button
+            type="button"
+            data-story-card
+            data-label="Story 03 • Penteados"
+            data-title="Produção e penteado editorial (espaço para vídeo)"
+            class="story-card reveal-card group relative shrink-0 w-[260px] sm:w-[290px] aspect-[9/16] rounded-3xl overflow-hidden border border-gold/25 bg-obsidian text-left snap-start cursor-pointer"
+          >
+            <div class="absolute top-3.5 left-4 right-4 z-20 h-1 rounded-full bg-cream/25 overflow-hidden">
+              <div class="story-progress-fill h-full bg-champagne"></div>
+            </div>
+            <img
+              src="assets/images/trans-loiro.jpg"
+              alt="Story de penteado editorial"
+              class="editorial-card-img w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-obsidian/35"></div>
+            <div class="absolute top-8 left-4 z-20 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian/65 backdrop-blur-sm border border-gold/30 text-[10px] uppercase tracking-wider text-champagne">
+              <i data-lucide="play" class="w-3 h-3 fill-champagne" aria-hidden="true"></i>
+              <span>Vídeo</span>
+            </div>
+            <div class="absolute bottom-6 left-5 right-5 z-20">
+              <span class="text-[10px] uppercase tracking-[0.22em] text-champagne block mb-1">Penteados</span>
+              <p class="font-serif-editorial text-xl text-cream">Coque Editorial</p>
+            </div>
+          </button>
+
+          <!-- Story 4 -->
+          <button
+            type="button"
+            data-story-card
+            data-label="Story 04 • Maquiagem"
+            data-title="Produção de maquiagem luminosa (espaço para vídeo)"
+            class="story-card reveal-card group relative shrink-0 w-[260px] sm:w-[290px] aspect-[9/16] rounded-3xl overflow-hidden border border-gold/25 bg-obsidian text-left snap-start cursor-pointer"
+          >
+            <div class="absolute top-3.5 left-4 right-4 z-20 h-1 rounded-full bg-cream/25 overflow-hidden">
+              <div class="story-progress-fill h-full bg-champagne"></div>
+            </div>
+            <img
+              src="assets/images/spec-maquiagem.jpg"
+              alt="Story de maquiagem editorial"
+              class="editorial-card-img w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-obsidian/35"></div>
+            <div class="absolute top-8 left-4 z-20 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian/65 backdrop-blur-sm border border-gold/30 text-[10px] uppercase tracking-wider text-champagne">
+              <i data-lucide="play" class="w-3 h-3 fill-champagne" aria-hidden="true"></i>
+              <span>Vídeo</span>
+            </div>
+            <div class="absolute bottom-6 left-5 right-5 z-20">
+              <span class="text-[10px] uppercase tracking-[0.22em] text-champagne block mb-1">Maquiagem</span>
+              <p class="font-serif-editorial text-xl text-cream">Beleza Natural</p>
+            </div>
+          </button>
+
+          <!-- Story 5 -->
+          <button
+            type="button"
+            data-story-card
+            data-label="Story 05 • Unhas"
+            data-title="Acabamento impecável em unhas (espaço para vídeo)"
+            class="story-card reveal-card group relative shrink-0 w-[260px] sm:w-[290px] aspect-[9/16] rounded-3xl overflow-hidden border border-gold/25 bg-obsidian text-left snap-start cursor-pointer"
+          >
+            <div class="absolute top-3.5 left-4 right-4 z-20 h-1 rounded-full bg-cream/25 overflow-hidden">
+              <div class="story-progress-fill h-full bg-champagne"></div>
+            </div>
+            <img
+              src="assets/images/spec-unhas.jpg"
+              alt="Story de manicure e unhas"
+              class="editorial-card-img w-full h-full object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-obsidian/35"></div>
+            <div class="absolute top-8 left-4 z-20 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian/65 backdrop-blur-sm border border-gold/30 text-[10px] uppercase tracking-wider text-champagne">
+              <i data-lucide="play" class="w-3 h-3 fill-champagne" aria-hidden="true"></i>
+              <span>Vídeo</span>
+            </div>
+            <div class="absolute bottom-6 left-5 right-5 z-20">
+              <span class="text-[10px] uppercase tracking-[0.22em] text-champagne block mb-1">Unhas</span>
+              <p class="font-serif-editorial text-xl text-cream">Elegância Sutil</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 5 — O NOVO PALLAS (CARD RETANGULAR ROTATIVO A CADA ~1s)
+         ===================================================================== -->
+    <section
+      id="o-pallas"
+      class="reveal-section relative min-h-screen w-full flex items-center bg-obsidian border-t border-gold/15 py-24 lg:py-28"
+    >
+      <div class="max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Fotografia Ampla do Ambiente + Card Retangular Rotativo -->
+          <div class="lg:col-span-6 reveal-item relative">
+            <div class="relative rounded-3xl overflow-hidden border border-gold/25 shadow-2xl">
+              <img
+                src="assets/images/salao-ambiente.jpg"
+                alt="Ambiente interno do PALLAS Salão Deluxe Beauty"
+                class="w-full aspect-[4/3] object-cover"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+
+              <!-- Card Retangular Arredondado Mudando Automaticamente -->
+              <div
+                id="ambiente-ticker"
+                class="feature-ticker-card absolute bottom-5 left-5 right-5 sm:right-auto sm:min-w-[340px] rounded-2xl bg-obsidian/88 backdrop-blur-xl border border-champagne/45 p-5 shadow-2xl cursor-pointer"
+                title="Clique para avançar ou passe o mouse para pausar"
+              >
+                <div class="flex items-center justify-between gap-4 mb-2">
+                  <span class="text-[10px] uppercase tracking-[0.22em] text-champagne font-medium">
+                    Diferenciais do Espaço
+                  </span>
+                  <span id="ticker-counter" class="text-[10px] tracking-widest text-cream-muted">
+                    01 / 06
+                  </span>
+                </div>
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-champagne/15 border border-champagne/40 flex items-center justify-center shrink-0">
+                    <i id="ticker-icon" data-lucide="car" class="w-5 h-5 text-champagne" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 id="ticker-title" class="font-serif-editorial text-xl text-cream leading-tight">
+                      Estacionamento próprio
+                    </h3>
+                    <p id="ticker-desc" class="text-xs text-cream-muted mt-1 font-light">
+                      Comodidade e tranquilidade desde a sua chegada.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Texto Editorial & Marcas -->
+          <div class="lg:col-span-6 space-y-8">
+            <div class="space-y-4">
+              <div class="reveal-item flex items-center gap-4">
+                <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+                <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+                  O Novo PALLAS
+                </span>
+              </div>
+
+              <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl leading-[1.1] text-cream font-normal">
+                Uma história que evolui.<br />
+                <span class="italic text-champagne">Uma experiência que se renova.</span>
+              </h2>
+
+              <p class="reveal-item text-base sm:text-lg text-cream-muted leading-relaxed font-light">
+                São 10 anos de dedicação à beleza. Agora, o PALLAS vive um novo capítulo, com um espaço pensado para oferecer ainda mais conforto, cuidado e atenção em cada atendimento.
+              </p>
+            </div>
+
+            <div class="reveal-item grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-gold/20">
+              <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-champagne mb-2">Marcas Parceiras</p>
+                <p class="text-sm text-cream/90 font-light leading-relaxed">
+                  Redken • Schwarzkopf Professional • L'Oréal Professionnel
+                </p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-champagne mb-2">Hospitalidade</p>
+                <p class="text-sm text-cream/90 font-light leading-relaxed">
+                  Recepção atenciosa com café, bolo, biscoitos e chá durante sua visita.
+                </p>
+              </div>
+            </div>
+
+            <div class="reveal-item pt-2">
+              <a
+                href="#contato"
+                data-whatsapp="geral"
+                class="inline-flex items-center gap-3 px-8 py-4 rounded-full btn-outline-gold text-xs uppercase tracking-[0.16em] font-medium cursor-pointer"
+              >
+                <span>Conhecer o novo PALLAS</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-champagne" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 6 — PROFISSIONAIS (FOTOS EM ALTA QUALIDADE DO ZIP 1)
+         ===================================================================== -->
+    <section
+      id="profissionais"
+      class="reveal-section relative min-h-screen w-full flex items-center bg-graphite border-t border-gold/15 py-24 lg:py-28"
+    >
+      <div class="max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+          <div class="max-w-2xl space-y-4">
+            <div class="reveal-item flex items-center gap-4">
+              <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+              <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+                Profissionais
+              </span>
+            </div>
+            <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl leading-[1.1] text-cream font-normal">
+              Talento, técnica e <span class="italic text-champagne">dedicação</span> em cada detalhe.
+            </h2>
+            <p class="reveal-item text-base sm:text-lg text-cream-muted font-light leading-relaxed">
+              Por trás de cada atendimento, profissionais que compartilham o compromisso com a beleza e a excelência.
+            </p>
+          </div>
+          <p class="reveal-item text-xs text-cream-muted/75 max-w-xs lg:text-right">
+            Perfis demonstrativos preparados para receber os nomes e biografias oficiais da equipe.
+          </p>
+        </div>
+
+        <div class="reveal-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <button
+            type="button"
+            data-team-member="prof-1"
+            class="reveal-card group relative aspect-[3/4.2] rounded-2xl overflow-hidden border border-gold/25 bg-obsidian text-left cursor-pointer"
+          >
+            <img
+              src="assets/images/team-1.jpg"
+              alt="Especialista em Cabelos — Perfil demonstrativo"
+              class="editorial-card-img w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <span class="text-[11px] uppercase tracking-[0.22em] text-champagne block mb-1">Cabelo</span>
+              <h3 class="font-serif-editorial text-2xl text-cream">Especialista PALLAS</h3>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            data-team-member="prof-2"
+            class="reveal-card group relative aspect-[3/4.2] rounded-2xl overflow-hidden border border-gold/25 bg-obsidian text-left cursor-pointer"
+          >
+            <img
+              src="assets/images/team-2.jpg"
+              alt="Especialista em Maquiagem — Perfil demonstrativo"
+              class="editorial-card-img w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <span class="text-[11px] uppercase tracking-[0.22em] text-champagne block mb-1">Maquiagem</span>
+              <h3 class="font-serif-editorial text-2xl text-cream">Especialista PALLAS</h3>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            data-team-member="prof-3"
+            class="reveal-card group relative aspect-[3/4.2] rounded-2xl overflow-hidden border border-gold/25 bg-obsidian text-left cursor-pointer"
+          >
+            <img
+              src="assets/images/team-3.jpg"
+              alt="Especialista em Unhas — Perfil demonstrativo"
+              class="editorial-card-img w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <span class="text-[11px] uppercase tracking-[0.22em] text-champagne block mb-1">Unhas</span>
+              <h3 class="font-serif-editorial text-2xl text-cream">Especialista PALLAS</h3>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            data-team-member="prof-4"
+            class="reveal-card group relative aspect-[3/4.2] rounded-2xl overflow-hidden border border-gold/25 bg-obsidian text-left cursor-pointer"
+          >
+            <img
+              src="assets/images/team-4.jpg"
+              alt="Especialista em Estética — Perfil demonstrativo"
+              class="editorial-card-img w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <span class="text-[11px] uppercase tracking-[0.22em] text-champagne block mb-1">Estética</span>
+              <h3 class="font-serif-editorial text-2xl text-cream">Especialista PALLAS</h3>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 7 — DIA DA NOIVA (FOTO EM ALTA RESOLUÇÃO DA NOIVA)
+         ===================================================================== -->
+    <section
+      id="dia-da-noiva"
+      class="reveal-section relative min-h-screen w-full flex items-center overflow-hidden bg-obsidian border-t border-gold/20 py-24 lg:py-28"
+    >
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img
+          src="assets/images/noiva-editorial.jpg"
+          alt="Noiva em produção bridal editorial do PALLAS Salão Deluxe Beauty"
+          class="bridal-parallax w-full h-full object-cover object-center lg:object-right opacity-95"
+          loading="lazy"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/85 lg:via-obsidian/55 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/60"></div>
+      </div>
+
+      <div class="editorial-arc absolute -right-44 top-1/2 -translate-y-1/2 w-[560px] h-[560px] opacity-35 hidden xl:block"></div>
+
+      <div class="relative z-10 max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 space-y-7">
+            <div class="reveal-item flex items-center gap-4">
+              <span class="h-px w-12 bg-champagne" aria-hidden="true"></span>
+              <span class="text-xs uppercase tracking-[0.3em] text-champagne font-medium">
+                Experiência Exclusiva • Dia da Noiva
+              </span>
+            </div>
+
+            <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.08] text-cream font-normal">
+              Um dia inesquecível merece um <span class="italic text-champagne">cuidado à altura.</span>
+            </h2>
+
+            <p class="reveal-item text-base sm:text-xl text-cream/90 leading-relaxed font-light max-w-xl">
+              No seu grande dia, cada detalhe importa. Conheça a experiência de Dia da Noiva do PALLAS e descubra como podemos fazer parte desse momento.
+            </p>
+
+            <div class="reveal-item grid grid-cols-1 sm:grid-cols-3 gap-5 py-4 border-y border-gold/25">
+              <div class="flex items-center gap-3">
+                <i data-lucide="gem" class="w-4 h-4 text-champagne shrink-0" aria-hidden="true"></i>
+                <span class="text-xs sm:text-sm text-cream/90">Atendimento exclusivo</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i data-lucide="heart" class="w-4 h-4 text-champagne shrink-0" aria-hidden="true"></i>
+                <span class="text-xs sm:text-sm text-cream/90">Produção personalizada</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i data-lucide="calendar-check" class="w-4 h-4 text-champagne shrink-0" aria-hidden="true"></i>
+                <span class="text-xs sm:text-sm text-cream/90">Agendamento antecipado</span>
+              </div>
+            </div>
+
+            <div class="reveal-item pt-2">
+              <a
+                href="#contato"
+                data-whatsapp="noiva"
+                class="inline-flex items-center gap-3 px-8 py-4 rounded-full btn-champagne text-sm font-medium tracking-wide cursor-pointer"
+              >
+                <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+                <span>Conheça o Dia da Noiva</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 hidden lg:flex justify-end items-end self-end pt-56">
+            <p class="font-serif-editorial italic text-3xl text-cream/90 text-right max-w-xs leading-snug drop-shadow-lg">
+              Beleza para um momento inesquecível.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 8 — AVALIAÇÕES (MURAL EDITORIAL DE CREDIBILIDADE)
+         ===================================================================== -->
+    <section
+      id="avaliacoes"
+      class="reveal-section relative min-h-screen w-full flex items-center bg-graphite border-t border-gold/15 py-24 lg:py-28"
+    >
+      <div class="max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12">
+        <!-- Cabeçalho + Selo Google -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-14 pb-10 border-b border-gold/20">
+          <div class="max-w-2xl space-y-4">
+            <div class="reveal-item flex items-center gap-4">
+              <span class="h-px w-12 bg-gold" aria-hidden="true"></span>
+              <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+                Avaliações
+              </span>
+            </div>
+            <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl leading-[1.1] text-cream font-normal">
+              Histórias reais. <span class="italic text-champagne">Experiências que ficam.</span>
+            </h2>
+            <p class="reveal-item text-base sm:text-lg text-cream-muted font-light leading-relaxed">
+              Conheça um pouco do que nossas clientes dizem sobre viver o PALLAS.
+            </p>
+          </div>
+
+          <!-- Bloco Nota Google -->
+          <div class="reveal-item flex flex-wrap items-center gap-6 p-6 rounded-2xl bg-obsidian/90 border border-gold/30">
+            <div class="flex items-baseline gap-2">
+              <span class="font-serif-editorial text-5xl text-champagne">5,0</span>
+              <span class="text-xs text-cream-muted uppercase tracking-widest">/ 5.0</span>
+            </div>
+            <div class="h-10 w-px bg-gold/25 hidden sm:block" aria-hidden="true"></div>
+            <div>
+              <div class="flex items-center gap-1 text-champagne mb-1" aria-label="Avaliação de 5 estrelas">
+                <i data-lucide="star" class="w-4 h-4 fill-champagne" aria-hidden="true"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-champagne" aria-hidden="true"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-champagne" aria-hidden="true"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-champagne" aria-hidden="true"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-champagne" aria-hidden="true"></i>
+              </div>
+              <p class="text-xs text-cream-muted">Referência Google • 96 avaliações (a confirmar)</p>
+            </div>
+            <a
+              href="#"
+              data-reviews-link
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full btn-outline-gold text-xs uppercase tracking-[0.14em] font-medium cursor-pointer"
+            >
+              <span>Ver no Google</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5 text-champagne" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Grid Editorial de 3 Depoimentos Demonstrativos -->
+        <div class="reveal-grid grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="reveal-card p-8 rounded-2xl bg-obsidian border border-gold/20 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="flex items-center gap-1 text-champagne">
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                </div>
+                <span class="text-[10px] uppercase tracking-widest text-cream-muted/70">Ilustrativo</span>
+              </div>
+              <p class="font-serif-editorial italic text-lg text-cream/90 leading-relaxed">
+                “Espaço reservado para depoimento real de cliente sobre o atendimento e cuidado da equipe PALLAS.”
+              </p>
+            </div>
+            <div class="pt-4 border-t border-gold/15">
+              <p class="text-sm font-medium text-cream">Cliente PALLAS 01</p>
+              <p class="text-xs text-cream-muted">Avaliação Google (placeholder)</p>
+            </div>
+          </article>
+
+          <article class="reveal-card p-8 rounded-2xl bg-obsidian border border-gold/20 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="flex items-center gap-1 text-champagne">
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                </div>
+                <span class="text-[10px] uppercase tracking-widest text-cream-muted/70">Ilustrativo</span>
+              </div>
+              <p class="font-serif-editorial italic text-lg text-cream/90 leading-relaxed">
+                “Estrutura pronta para exibir avaliações reais sobre a experiência no novo ambiente em Jardim Camburi.”
+              </p>
+            </div>
+            <div class="pt-4 border-t border-gold/15">
+              <p class="text-sm font-medium text-cream">Cliente PALLAS 02</p>
+              <p class="text-xs text-cream-muted">Avaliação Google (placeholder)</p>
+            </div>
+          </article>
+
+          <article class="reveal-card p-8 rounded-2xl bg-obsidian border border-gold/20 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="flex items-center gap-1 text-champagne">
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-champagne" aria-hidden="true"></i>
+                </div>
+                <span class="text-[10px] uppercase tracking-widest text-cream-muted/70">Ilustrativo</span>
+              </div>
+              <p class="font-serif-editorial italic text-lg text-cream/90 leading-relaxed">
+                “Depoimento demonstrativo preparado para substituição pelas avaliações oficiais confirmadas antes do lançamento.”
+              </p>
+            </div>
+            <div class="pt-4 border-t border-gold/15">
+              <p class="text-sm font-medium text-cream">Cliente PALLAS 03</p>
+              <p class="text-xs text-cream-muted">Avaliação Google (placeholder)</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 9 — VISITE O PALLAS + RODAPÉ REDESENHADO
+         ===================================================================== -->
+    <section
+      id="contato"
+      class="reveal-section relative min-h-screen w-full flex flex-col justify-between bg-obsidian border-t border-gold/15 pt-24 pb-12"
+    >
+      <div class="max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12 my-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <!-- Painel Editorial de Contato -->
+          <div class="lg:col-span-5 flex flex-col justify-between p-8 sm:p-10 rounded-3xl bg-graphite border border-gold/25">
+            <div class="space-y-6">
+              <div class="reveal-item flex items-center gap-4">
+                <span class="h-px w-10 bg-gold" aria-hidden="true"></span>
+                <span class="text-xs uppercase tracking-[0.28em] text-champagne font-medium">
+                  Visite o PALLAS
+                </span>
+              </div>
+
+              <h2 class="reveal-item font-serif-editorial text-4xl sm:text-5xl leading-[1.1] text-cream font-normal">
+                Seu próximo momento de <span class="italic text-champagne">beleza começa aqui.</span>
+              </h2>
+
+              <p class="reveal-item text-base text-cream-muted font-light leading-relaxed">
+                Estamos esperando você no PALLAS. Venha conhecer nosso espaço e viver essa experiência.
+              </p>
+
+              <div class="reveal-item space-y-5 pt-6 border-t border-gold/20">
+                <div class="flex items-start gap-3.5">
+                  <i data-lucide="map-pin" class="w-5 h-5 text-champagne mt-0.5 shrink-0" aria-hidden="true"></i>
+                  <div>
+                    <h3 class="text-sm font-medium text-cream">PALLAS Salão Deluxe Beauty</h3>
+                    <p class="text-sm text-cream-muted font-light mt-0.5">
+                      Av. Gov. Eurico Resende, 160 — Jardim Camburi, Vitória – ES
+                    </p>
+                    <p class="text-[11px] text-champagne/75 mt-1">
+                      * Endereço de referência sujeito à confirmação oficial.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <i data-lucide="clock" class="w-5 h-5 text-champagne mt-0.5 shrink-0" aria-hidden="true"></i>
+                  <div>
+                    <h3 class="text-sm font-medium text-cream">Horário de funcionamento</h3>
+                    <p class="text-sm text-cream-muted font-light mt-0.5">
+                      A confirmar antes da publicação oficial.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal-item flex flex-wrap items-center gap-3.5 pt-8">
+              <a
+                href="#"
+                data-whatsapp="geral"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full btn-champagne text-sm font-medium tracking-wide cursor-pointer"
+              >
+                <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+                <span>Agendar pelo WhatsApp</span>
+              </a>
+
+              <a
+                href="#"
+                data-maps-link
+                class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full btn-outline-gold text-xs uppercase tracking-[0.14em] font-medium cursor-pointer"
+              >
+                <i data-lucide="navigation" class="w-3.5 h-3.5 text-champagne" aria-hidden="true"></i>
+                <span>Traçar rota</span>
+              </a>
+
+              <a
+                href="#"
+                data-instagram-link
+                aria-label="Instagram oficial do PALLAS"
+                class="inline-flex items-center justify-center w-12 h-12 rounded-full btn-outline-gold cursor-pointer"
+              >
+                <svg class="w-4 h-4 text-champagne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Mapa Incorporado em Moldura Editorial -->
+          <div class="lg:col-span-7 reveal-item relative rounded-3xl overflow-hidden border border-gold/25 bg-surface shadow-2xl min-h-[420px]">
+            <iframe
+              title="Mapa de localização — PALLAS Salão Deluxe Beauty"
+              src="https://www.google.com/maps?q=Av.+Gov.+Eurico+Resende,+160,+Jardim+Camburi,+Vit%C3%B3ria+-+ES&output=embed"
+              class="w-full h-full min-h-[420px] grayscale contrast-125 opacity-90 hover:grayscale-0 hover:opacity-100 transition-all duration-500 border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="absolute top-5 left-5 px-4 py-2 rounded-full bg-obsidian/85 backdrop-blur-md border border-gold/35 text-[11px] uppercase tracking-[0.2em] text-champagne pointer-events-none">
+              Jardim Camburi • Vitória – ES
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rodapé Limpo com Monograma Vetorial Oficial -->
+      <footer class="max-w-[1440px] w-full mx-auto px-5 sm:px-8 lg:px-12 mt-16 pt-10 border-t border-gold/20">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+          <div class="flex items-center gap-4">
+            <svg width="42" height="42" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="32" r="29" stroke="#D9B67D" stroke-width="1.6" />
+              <path d="M25 18H35.5C41.8 18 45.5 21.3 45.5 26.2C45.5 31.3 41.5 34.8 35.2 34.8H29.5V46.5H25V18ZM29.5 21.8V31H34.8C38.8 31 41 29.1 41 26.2C41 23.4 38.8 21.8 34.8 21.8H29.5Z" fill="#D9B67D" />
+              <path d="M31.5 24.5C26 24.5 21.5 28.2 21.5 32.8C21.5 36.7 24.8 39.8 29.2 40.7" stroke="#D9B67D" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <div>
+              <p class="font-serif-editorial text-lg tracking-[0.24em] text-cream">PALLAS</p>
+              <p class="text-[11px] uppercase tracking-[0.18em] text-cream-muted">
+                Salão Deluxe Beauty • Jardim Camburi, Vitória – ES
+              </p>
+            </div>
+          </div>
+
+          <nav aria-label="Links do rodapé" class="flex flex-wrap justify-center gap-6 text-xs text-cream-muted">
+            <a href="#inicio" class="hover:text-champagne transition-colors">Início</a>
+            <a href="#o-pallas" class="hover:text-champagne transition-colors">O PALLAS</a>
+            <a href="#especialidades" class="hover:text-champagne transition-colors">Especialidades</a>
+            <a href="#transformacoes" class="hover:text-champagne transition-colors">Transformações</a>
+            <a href="#profissionais" class="hover:text-champagne transition-colors">Profissionais</a>
+            <a href="#dia-da-noiva" class="hover:text-champagne transition-colors">Dia da Noiva</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <a
+              href="#"
+              data-instagram-link
+              aria-label="Instagram PALLAS"
+              class="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center text-cream/80 hover:border-champagne hover:text-champagne transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+              </svg>
+            </a>
+            <a
+              href="#"
+              data-whatsapp="geral"
+              aria-label="WhatsApp PALLAS"
+              class="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center text-cream/80 hover:border-champagne hover:text-champagne transition-colors cursor-pointer"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <p class="text-center text-[11px] text-cream-muted/60 mt-8">
+          © 2026 PALLAS Salão Deluxe Beauty. Conceito e Autoridade em Beleza. Seu atendimento, uma experiência!
+        </p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Botão Flutuante WhatsApp (Visível após rolar a Hero) -->
+  <a
+    id="floating-wa"
+    href="#"
+    data-whatsapp="geral"
+    aria-label="Agendar horário pelo WhatsApp"
+    class="fixed bottom-6 right-6 z-30 group flex items-center gap-3 px-4 py-3.5 rounded-full bg-obsidian/90 backdrop-blur-md border border-champagne/60 text-champagne shadow-2xl hover:bg-champagne hover:text-obsidian transition-all duration-300 cursor-pointer opacity-0 pointer-events-none translate-y-3"
+  >
+    <i data-lucide="message-circle" class="w-5 h-5" aria-hidden="true"></i>
+    <span class="hidden sm:inline text-xs uppercase tracking-[0.14em] font-medium">Agendar</span>
+  </a>
+
+  <!-- Modal de Detalhes -->
+  <div
+    id="info-modal"
+    class="modal-backdrop fixed inset-0 z-50 bg-obsidian/85 backdrop-blur-md flex items-center justify-center p-5"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="info-modal-title"
+  >
+    <div class="relative w-full max-w-lg rounded-2xl bg-graphite border border-gold/30 p-8 shadow-2xl space-y-5">
+      <button
+        id="info-modal-close"
+        type="button"
+        aria-label="Fechar janela"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full border border-gold/25 flex items-center justify-center text-cream-muted hover:text-champagne hover:border-champagne transition-colors cursor-pointer"
+      >
+        <i data-lucide="x" class="w-4 h-4" aria-hidden="true"></i>
+      </button>
+
+      <p id="info-modal-eyebrow" class="text-[11px] uppercase tracking-[0.24em] text-champagne font-medium"></p>
+      <h3 id="info-modal-title" class="font-serif-editorial text-3xl text-cream"></h3>
+      <p id="info-modal-body" class="text-sm text-cream/85 leading-relaxed font-light"></p>
+      <p id="info-modal-note" class="text-xs text-cream-muted/80 italic border-l-2 border-gold/40 pl-3"></p>
+
+      <div class="pt-3">
+        <a
+          id="info-modal-cta"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full btn-champagne text-xs uppercase tracking-[0.14em] font-medium cursor-pointer"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+          <span>Consultar pelo WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox / Player de Stories (Suporta Imagens e Vídeos) -->
+  <div
+    id="gallery-lightbox"
+    class="modal-backdrop fixed inset-0 z-50 bg-obsidian/95 backdrop-blur-lg flex flex-col justify-between p-5 sm:p-8"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="lightbox-title"
+  >
+    <div class="flex items-center justify-between max-w-6xl w-full mx-auto">
+      <div>
+        <span id="lightbox-category" class="text-[11px] uppercase tracking-[0.22em] text-champagne block"></span>
+        <h3 id="lightbox-title" class="font-serif-editorial text-lg sm:text-xl text-cream"></h3>
+      </div>
+      <div class="flex items-center gap-4">
+        <span id="lightbox-counter" class="text-xs text-cream-muted"></span>
+        <button
+          id="lightbox-close"
+          type="button"
+          aria-label="Fechar visualização ampliada"
+          class="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center text-cream hover:text-champagne hover:border-champagne transition-colors cursor-pointer"
+        >
+          <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="relative flex-1 flex items-center justify-center max-w-5xl w-full mx-auto my-4">
+      <button
+        id="lightbox-prev"
+        type="button"
+        aria-label="Story anterior"
+        class="absolute left-0 sm:left-2 z-10 w-11 h-11 rounded-full bg-obsidian/80 border border-gold/35 flex items-center justify-center text-cream hover:text-champagne hover:border-champagne transition-colors cursor-pointer"
+      >
+        <i data-lucide="chevron-left" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        class="max-h-[75vh] max-w-full object-contain rounded-2xl border border-gold/20 shadow-2xl"
+      />
+      <video
+        id="lightbox-video"
+        controls
+        playsinline
+        class="hidden max-h-[75vh] max-w-full rounded-2xl border border-gold/20 shadow-2xl"
+      ></video>
+
+      <button
+        id="lightbox-next"
+        type="button"
+        aria-label="Próximo story"
+        class="absolute right-0 sm:right-2 z-10 w-11 h-11 rounded-full bg-obsidian/80 border border-gold/35 flex items-center justify-center text-cream hover:text-champagne hover:border-champagne transition-colors cursor-pointer"
+      >
+        <i data-lucide="chevron-right" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <p class="text-center text-xs text-cream-muted">
+      Use as setas do teclado ou ESC para navegar e fechar.
+    </p>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
