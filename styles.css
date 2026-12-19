@@ -317,3 +317,24 @@ img,video,iframe{max-width:100%}
 
 
 
+
+/* Rodada: Universo foto completa, Especialidades maiores, Transformações centro nítido. */
+#especialidades>p,#especialidades .max-w-3xl p{font-size:1.14rem!important;line-height:1.78!important}
+#especialidades a{font-size:1rem!important;padding:17px 34px!important;min-height:56px}
+#especialidades button h3{font-size:1.62rem!important;letter-spacing:.06em}
+#especialidades button p{font-size:1.06rem!important;line-height:1.65!important}
+#galeria-track>*{filter:blur(2.6px) brightness(.7) saturate(.92);transform:rotateY(-11deg) scale(.9) translateY(14px);transition:transform .45s ease,opacity .45s ease,filter .45s ease}
+#galeria-track>*.is-front{filter:blur(0) brightness(1.06) saturate(1.08);transform:rotateY(0) scale(1.02) translateY(0)}
+@media (min-width:768px){
+  #inicio>div:first-of-type{width:66%!important}
+  #inicio>div:first-of-type img{object-position:54% 16%!important}
+  #universo .universo-media{width:58%!important;height:100%!important;top:0!important;border-radius:0!important}
+  #universo .universo-media img{object-position:56% 22%!important}
+  #universo .universo-media>div:nth-of-type(1){background:linear-gradient(90deg,rgba(9,8,7,.97) 0%,rgba(9,8,7,.8) 30%,rgba(9,8,7,.4) 50%,rgba(9,8,7,.08) 64%,rgba(9,8,7,0) 72%)!important}
+  #especialidades button img{height:350px!important;width:100%;object-fit:cover;object-position:center 30%}
+}
+@media (max-width:767px){
+  #universo .universo-media{height:48svh!important;min-height:360px!important;border-radius:0!important;width:100%!important}
+  #especialidades button img{height:270px!important;width:100%;object-fit:cover;object-position:center 30%}
+  #especialidades button h3{font-size:1.45rem!important}
+}
