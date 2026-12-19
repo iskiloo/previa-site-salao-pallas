@@ -239,3 +239,13 @@ img,video,iframe{max-width:100%}
   #info-modal>div,#gallery-lightbox>div{max-width:calc(100vw - 24px)!important;max-height:calc(100svh - 24px);overflow:auto}
   #lightbox-video{max-width:100%;max-height:70svh;background:#000}  .hero-portrait{transform:none!important}
 }
+
+/* Hero: luz, brilho e contraste preservados sobre a modelo.
+   Fade só atrás do texto (esquerda) e na transição inferior. */
+#inicio>div:first-of-type img{filter:brightness(1.1) contrast(1.07) saturate(1.1)}
+#inicio>div:first-of-type>div:nth-of-type(1){background:linear-gradient(90deg,rgba(9,8,7,.94) 0%,rgba(9,8,7,.82) 28%,rgba(9,8,7,.42) 42%,rgba(9,8,7,.12) 50%,rgba(9,8,7,0) 56%)!important}
+#inicio>div:first-of-type>div:nth-of-type(2){background:linear-gradient(180deg,rgba(9,8,7,.22) 0%,rgba(9,8,7,0) 18%,rgba(9,8,7,0) 72%,rgba(9,8,7,.6) 100%)!important}
+@media (max-width:767px){
+  #inicio>div:first-of-type>div:nth-of-type(1){display:none!important}
+  #inicio>div:first-of-type>div:nth-of-type(2){display:block!important;background:linear-gradient(180deg,rgba(9,8,7,0) 74%,rgba(9,8,7,.62) 100%)!important}
+}
