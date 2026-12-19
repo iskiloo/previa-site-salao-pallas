@@ -607,3 +607,43 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("video").forEach((v) => { v.setAttribute("playsinline", ""); v.preload = "none"; v.removeAttribute("autoplay"); });
   document.addEventListener("visibilitychange", () => { if (document.hidden) document.querySelectorAll("video").forEach((v) => v.pause()); });
 })();
+
+// Rodada aprovada: trilhos arrastáveis, cartão da frente e esteira de avaliações.
+(() => {
+  const uni = document.querySelector('#universo img');
+  if (uni && uni.parentElement) uni.parentElement.classList.add('universo-media');
+  const difImg = document.querySelector('#o-pallas img');
+  if (difImg) { let n = difImg; for (let i = 0; i < 4 && n.parentElement; i++) n = n.parentElement; n.classList.add('dif-card'); }
+  const markFront = (track) => {
+    if (!track) return;
+    const cards = [...track.children];
+    let best = cards[0], bestDist = Infinity;
+    cards.forEach((c) => { const d = Math.abs(c.offsetLeft - track.scrollLeft - 24); if (d < bestDist) { bestDist = d; best = c; } });
+    cards.forEach((c) => c.classList.toggle('is-front', c === best));
+  };
+  const dragScroll = (track) => {
+    if (!track) return;
+    let down = false, startX = 0, startScroll = 0, moved = false;
+    track.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') return; down = true; moved = false; startX = e.clientX; startScroll = track.scrollLeft; });
+    window.addEventListener('pointermove', (e) => { if (!down) return; const dx = e.clientX - startX; if (Math.abs(dx) > 6) moved = true; track.scrollLeft = startScroll - dx; });
+    window.addEventListener('pointerup', () => { down = false; });
+    track.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    track.addEventListener('scroll', () => markFront(track), { passive: true });
+    markFront(track);
+  };
+  dragScroll(document.getElementById('galeria-track'));
+  const profBtn = document.querySelector('#profissionais button');
+  if (profBtn && profBtn.parentElement) { profBtn.parentElement.classList.add('prof-track'); dragScroll(profBtn.parentElement); }
+  const aval = document.querySelector('#avaliacoes article');
+  if (aval && aval.parentElement) {
+    const track = aval.parentElement;
+    track.classList.add('aval-track');
+    if (track.parentElement) track.parentElement.classList.add('aval-viewport');
+    [...track.children].forEach((c) => { const clone = c.cloneNode(true); clone.setAttribute('aria-hidden', 'true'); track.appendChild(clone); });
+    const vp = track.parentElement;
+    if (vp) {
+      vp.addEventListener('touchstart', () => vp.classList.add('is-paused'), { passive: true });
+      vp.addEventListener('touchend', () => setTimeout(() => vp.classList.remove('is-paused'), 2500), { passive: true });
+    }
+  }
+})();
