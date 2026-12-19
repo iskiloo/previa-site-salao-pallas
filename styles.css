@@ -310,3 +310,10 @@ img,video,iframe{max-width:100%}
   #universo .universo-media img{object-position:60% 22%!important}
   #universo>div:nth-of-type(2){padding:36px 20px 52px!important}
 }
+
+#galeria-track>*,.prof-track>*,.aval-track>article{visibility:visible!important}
+#galeria-track>*{opacity:.86!important}
+#galeria-track>*.is-front,.prof-track>*,.aval-track>article{opacity:1!important}
+
+
+
